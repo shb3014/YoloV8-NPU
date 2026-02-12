@@ -1,0 +1,38 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Executables
+YoloV8_NPU
+
+# Object files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE files
+.vscode/
+.idea/
+*.user
+*.cbp.user
+
+# Temporary files
+*~
+*.swp
+*.swo
+.DS_Store
+
+# Output images
+out.jpg
+output_*.jpg
+
+# Logs
+*.log
